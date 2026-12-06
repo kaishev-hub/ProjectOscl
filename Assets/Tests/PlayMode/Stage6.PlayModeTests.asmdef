@@ -1,0 +1,7 @@
+{
+    "name": "Stage6.PlayModeTests",
+    "references": ["Unity.InputSystem"],
+    "optionalUnityReferences": ["TestAssemblies"],
+    "includePlatforms": [],
+    "autoReferenced": false
+}
